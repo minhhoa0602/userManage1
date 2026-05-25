@@ -2,6 +2,7 @@ package com.example.usermanager.controller;
 
 import com.example.usermanager.common.BaseResponse;
 import com.example.usermanager.common.Metadata;
+import com.example.usermanager.dto.request.LoginRequest;
 import com.example.usermanager.dto.request.UserCreateRequest;
 import com.example.usermanager.dto.request.UserFilter;
 import com.example.usermanager.dto.request.UserUpdateRequest;
@@ -102,4 +103,9 @@ public class UserController {
 
     //model-mapper runtime
     //mapstrucs complietime
+
+    @PostMapping("/login")
+    public ResponseEntity<BaseResponse<UserRes>> Login(@RequestBody LoginRequest loginRequest) {
+        return null;
+    }
 }
